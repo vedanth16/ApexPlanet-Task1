@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Webpage - ApexPlanet Task 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 20px;
+        }
+        header {
+            background-color: #0077cc;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+        }
+        h1, h2 {
+            margin: 10px 0;
+        }
+        p {
+            line-height: 1.6;
+        }
+        a {
+            color: #0077cc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        img {
+            max-width: 300px;
+            display: block;
+            margin: 10px auto;
+            border-radius: 8px;
+        }
+        .alert-button {
+            display: block;
+            margin: 25px auto;
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .alert-button:hover {
+            background-color: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to ApexPlanet Internship Task 1</h1>
+        <h2>Basics of Web Development</h2>
+    </header>
+    <section>
+        <p>This webpage demonstrates the basics of HTML, CSS, and JavaScript.</p>
+        <img src="https://via.placeholder.com/300x150.png?text=ApexPlanet+Logo" alt="ApexPlanet Logo" />
+        <p>Visit the <a href="https://apexplanet.in" target="_blank" rel="noopener noreferrer">ApexPlanet Website</a> for more info.</p>
+        <button class="alert-button" onclick="showAlert()">Click me!</button>
+    </section>
+
+    <script>
+        function showAlert() {
+            alert("Hello! This is a JavaScript alert on Task 1 project.");
+        }
+    </script>
+</body>
+</html>
